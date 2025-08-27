@@ -1,0 +1,287 @@
+@media (min-width: 1730px) {
+  .bookingHero .container {
+    margin-right: 0;
+    max-width: 1620px;
+  }
+}
+
+@media (min-width: 1620px) {
+  .HerosSection .container {
+    margin-right: 0;
+    max-width: 1620px;
+  }
+
+  .bookingHero .container {
+    margin-right: 0;
+    max-width: 1570px;
+  }
+}
+
+@media(max-width:1731px) {
+  .bookingHero .container {
+    margin-right: 0;
+    max-width: 1564px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1400px;
+  }
+}
+
+@media(max-width:1550px) {
+  .HerosSection::after {
+    width: 200px;
+    height: 200px;
+  }
+
+  .bookingHero .container {
+    margin-right: 0;
+    max-width: 1460px;
+  }
+
+}
+
+@media (max-width: 1400px) {
+  .locationCard img {
+    height: 228px;
+    width: 100%;
+  }
+
+  .bookingHero .container {
+    margin-right: 0;
+    max-width: 1190px;
+  }
+
+  .HerosSection {
+    background-size: cover;
+  }
+
+  h1 {
+    font-size: 45px;
+  }
+
+  h2 {
+    font-size: 35px;
+  }
+
+  .text-left ul.gap-3 {
+    gap: .4rem !important;
+  }
+}
+
+@media(max-width:1199px) {
+  .HerosSection::after {
+    width: 150px;
+    height: 150px;
+  }
+
+  .bookingHero .container {
+    margin-right: 0;
+    max-width: 1020px;
+  }
+
+  p,
+  a,
+  li,
+  span {
+    font-size: 14px;
+  }
+
+  h5 {
+    font-size: 20px;
+    margin-bottom: 0;
+  }
+
+  .locationCard img {
+    height: 160px;
+    width: 100%;
+  }
+
+  h6 {
+    font-weight: 400;
+    font-size: 18px;
+  }
+
+  .bookingHero .sectionText.gap-3 {
+    gap: .5rem !important;
+  }
+
+  .bookingSystemPage h2 {
+    font-size: 25px;
+  }
+}
+
+@media(max-width:991px) {
+  .bookingHero .container {
+    margin-right: 0;
+    max-width: 840px;
+  }
+
+  .headerMiddle {
+    position: fixed;
+    right: -100%;
+    width: 250px;
+    background: #fff;
+    height: 100%;
+    top: 0;
+    z-index: 9999;
+    transition: right 0.4s ease;
+  }
+
+  .headerMiddle ul {
+    flex-direction: column;
+    justify-content: start;
+    align-items: start !important;
+    gap: 0 !important;
+  }
+.headerMiddle ul li{
+  width: 100%;
+}
+.headerMiddle ul li a{
+  width: 100%;
+  padding: 15px;
+  display: flex;
+}
+.headerMiddle ul li a.active{
+  background: linear-gradient(135deg, #f9ec7d 0%, #f5b100 100%);
+  color: #000;
+}
+.headerMiddle ul li a.active::after{
+  display: none;
+}
+  .headerMiddle.active {
+    right: 0;
+  }
+   .MenuButton {
+    background: linear-gradient(135deg, #f9ec7d 0%, #f5b100 100%);
+    font-size: 20px;
+    height: 35px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+  .bookingHero::before{
+    display: none;
+  }
+}
+
+@media(max-width:767px) {
+  .bookingHero .bamnerImg {
+    right: 0;
+  }
+.swiper-button-nextt, .swiper-button-prevv, .restaurent-prev, .restaurent-next{
+  display: none;
+}
+  .logo {
+    width: 100px;
+  }
+
+  .MenuButton {
+    background: linear-gradient(135deg, #f9ec7d 0%, #f5b100 100%);
+    font-size: 20px;
+    height: 35px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .headeRight {
+    gap: .7rem !important;
+  }
+.locationCard img{
+  height: 250px;
+}
+  .btn.btn-primary,.btn.btn-secondary {
+    height: 35px;
+    font-size: 14px;
+    border-radius: 8px;
+    padding: 12px 14px !important;
+  }
+
+  .bookingOnePlace {
+    background-color: #F6F6F6;
+    padding: 35px 0;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+
+  .bannerImg {
+    text-align: center;
+  }
+
+  .bookingSystemPage .row {
+    gap: 20px 0;
+  }
+  .langCountryDropdown.gap-3{
+    gap: .2rem !important;
+  }
+  .langCountryDropdown .form-select{
+    padding-right: 20px;
+    padding-left: 0;
+    width: 5ch; 
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .langCountryDropdown{
+    padding: 0px 5px 0px 5px;
+  }
+  .countryDropdown img:last-child{
+    width: 12px;
+  }
+  .dropdown-toggle::after{
+    display: none;
+  }
+  .HerosSection{
+    padding-top: 80px;
+  }
+  .w-75 {
+    width: 100% !important;
+}
+  .headeRight .btn.btn-primary{
+        font-size: 11px;
+    padding: 10px !important;
+  }
+  .headeRight .btn.btn-primary i{
+    display: none;
+  }
+
+  .bookingHero {
+    padding: 70px 0 30px;
+  }
+
+  .bookingHero h1 {
+    font-size: 26px;
+  }
+
+  .bookingHero h1 br {
+    display: none;
+
+  }
+  .dropdown-toggle span{
+    display: none;
+  }
+      h2 {
+        font-size: 20px;
+    }
+    h1 ,h1 span{
+        font-size: 30px;
+    }
+    .sectionText.pb-5{
+      padding-bottom: 0 !important;
+    }
+    section {
+    padding: 20px 0;
+}
+    .nav-pills .nav-link {
+        font-size: 12px;
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
+
+/* Smooth transition setup */

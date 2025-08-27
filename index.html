@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rizera</title>
+    <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="assets/plugins/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header headerTransparent">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between">
+          <div class="logo">
+            <a href="javascript:void(0)">
+              <img
+                src="assets/images/rizera.svg"
+                alt="Rizera"
+                class="img-fluid"
+              />
+            </a>
+          </div>
+          <div class="headeRight d-flex align-items-center gap-3">
+            <div class="d-flex align-items-center langCountryDropdown gap-3">
+                   <div class="dropdown countryDropdown">
+                        <a class="btn dropdown-toggle d-flex align-items-center gap-2 mb-0" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="assets/images/morocco.png" alt="morocco" class="img-fluid">
+                            <span>Morocco</span>
+                            <img src="assets/images/arrow.png" alt="">
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><img src="assets/images/morocco.png" alt="morocco" class="img-fluid"><span>Morocco</span></a></li>
+                            <li><a class="dropdown-item" href="#"><img src="assets/images/morocco.png" alt="morocco" class="img-fluid"><span>Kuwait</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="divider"></div>
+                    <select class="form-select" aria-label="Default select example">
+                        <option selected>English</option>
+                        <option value="1">Arabic</option>
+                    </select> 
+           
+            </div>
+            <a href="booking-system.html" class="btn btn-primary">For Restaurants <i class="fa-solid fa-angle-right ms-3"></i></a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Header -->
+     <!-- Hero section -->
+      <section class="HerosSection position-relative pb-0 ">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-7">
+              <div class="sectionText d-flex flex-column gap-4 pb-5">
+                  <h1>Reserve a table at the best <span>restaurants</span> in your region</h1>
+                  <p>Just looking around? Let us suggest you something hot & happening!</p>
+                  <div class="serchBox w-75 position-relative">
+                    <div class="input-group mb-3">
+                      <input type="text" class="form-control" id="inputGroupFile02" placeholder="Search for restaurant or location">
+                      <button class="input-group-text" for="inputGroupFile02"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </div>
+                  </div>
+              </div>
+            </div>
+            <div class="col-md-5 align-self-end">
+              <div class="bannerImg">
+                <img src="assets/images/herobanner.webp" alt="banner" class="img-fluid">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="restaurantsList">
+        <div class="container">
+          <div class="d-flex align-items-center justify-content-between">
+            <h2>What's Your Mood?</h2>
+            <div class="arrowBtns d-flex align-items-center  position-relative">
+              <div class="swiper-button-prev"><i class="fa-solid fa-arrow-left-long"></i>   </div>
+              <div class="swiper-button-next"><i class="fa-solid fa-arrow-right-long"></i></div>
+            </div>
+          </div>
+          <div class="restaurantSlider mt-3 swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="restaurantCard d-flex align-items-center gap-3">
+                    <div class="flex-shrink-0">
+                      <img src="assets/images/american.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="cardText">
+                      <p>American</p>
+                      <p>838 Restaurants</p>
+                    </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="restaurantCard d-flex align-items-center gap-3">
+                    <div class="flex-shrink-0">
+                      <img src="assets/images/american.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="cardText">
+                      <p>American</p>
+                      <p>838 Restaurants</p>
+                    </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="restaurantCard d-flex align-items-center gap-3">
+                    <div class="flex-shrink-0">
+                      <img src="assets/images/american.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="cardText">
+                      <p>American</p>
+                      <p>838 Restaurants</p>
+                    </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="restaurantCard d-flex align-items-center gap-3">
+                    <div class="flex-shrink-0">
+                      <img src="assets/images/american.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="cardText">
+                      <p>American</p>
+                      <p>838 Restaurants</p>
+                    </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="restaurantCard d-flex align-items-center gap-3">
+                    <div class="flex-shrink-0">
+                      <img src="assets/images/american.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="cardText">
+                      <p>American</p>
+                      <p>838 Restaurants</p>
+                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+     <!-- Hero section -->
+      <!-- Discount Cards -->
+       <section class="discountOffers">
+        <div class="container">
+          <div class="position-relative">
+          <div class="discountSlider swiper ">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <a href="#" class="discountCard">
+                  <img src="assets/images/discount.webp" alt="discount" class="img-fluid">
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="#" class="discountCard">
+                  <img src="assets/images/discount2.webp" alt="discount" class="img-fluid">
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <a href="#" class="discountCard">
+                  <img src="assets/images/discount.webp" alt="discount" class="img-fluid">
+                </a>
+              </div>
+            </div>
+          </div>
+           <div class="arrowBtns d-flex align-items-center">
+              <div class="swiper-button-prevv"><i class="fa-solid fa-arrow-left-long"></i></div>
+              <div class="swiper-button-nextt"><i class="fa-solid fa-arrow-right-long"></i></div>
+            </div>
+          </div>
+        </div>
+       </section>
+      <!-- Discount Cards -->
+       <!-- Popular restaurants -->
+        <section class="popularRestaurants">
+          <div class="container">
+              <div class="sectionText w-75 mx-auto text-center">
+                <h2>Popular restaurants in Morocco</h2>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+              </div>
+              <div class="testauranTabs">
+                <ul class="nav nav-pills " id="pills-tab" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="pills-recommendation-tab" data-bs-toggle="pill" data-bs-target="#pills-recommendation" type="button" role="tab" aria-controls="pills-recommendation" aria-selected="true">Recommendation</button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-rating-tab" data-bs-toggle="pill" data-bs-target="#pills-rating" type="button" role="tab" aria-controls="pills-rating" aria-selected="false">Rating</button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-frequently-tab" data-bs-toggle="pill" data-bs-target="#pills-frequently" type="button" role="tab" aria-controls="pills-frequently" aria-selected="false">Frequently Visited</button>
+                  </li>
+                </ul>
+                <div class="tab-content" id="pills-tabContent">
+                  <div class="tab-pane fade show active" id="pills-recommendation" role="tabpanel" aria-labelledby="pills-recommendation-tab" tabindex="0">
+                    <div class="position-relative">
+                      <div class="restaurentSlider swiper">
+                        <div class="swiper-wrapper">
+                          <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex flex-column justify-content-center">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li class="disabled"> <img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2"><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex flex-column justify-content-center">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li class="disabled"><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li><img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2 "><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex justify-content-center flex-column">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li> <img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2"><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                             <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex flex-column justify-content-center">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li class="disabled"> <img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2"><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                          <div class="allRestaurents my-3 text-center">
+                            <a href="#">See All Restaurants<i class="fa-solid fa-arrow-right-long ms-3"></i></a>
+                          </div>
+                      </div>
+                       <div class="arrowBtns d-flex align-items-center">
+                        <div class="restaurent-prev "><i class="fa-solid fa-arrow-left-long"></i></div>
+                        <div class="restaurent-next"><i class="fa-solid fa-arrow-right-long"></i></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tab-pane fade" id="pills-rating" role="tabpanel" aria-labelledby="pills-rating-tab" tabindex="0">
+ <div class="position-relative">
+                      <div class="restaurentSlider swiper">
+                        <div class="swiper-wrapper">
+                          <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex justify-content-center flex-column">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li class="disabled"> <img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2"><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex justify-content-center flex-column">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li class="disabled"><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li><img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2 "><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex justify-content-center flex-column">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li> <img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2"><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                             <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex justify-content-center flex-column">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li class="disabled"> <img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2"><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                          <div class="allRestaurents my-3 text-center">
+                            <a href="#">See All Restaurants<i class="fa-solid fa-arrow-right-long ms-3"></i></a>
+                          </div>
+                      </div>
+                       <div class="arrowBtns d-flex align-items-center">
+                        <div class="restaurent-prev "><i class="fa-solid fa-arrow-left-long"></i></div>
+                        <div class="restaurent-next"><i class="fa-solid fa-arrow-right-long"></i></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tab-pane fade" id="pills-frequently" role="tabpanel" aria-labelledby="pills-frequently-tab" tabindex="0">
+ <div class="position-relative">
+                      <div class="restaurentSlider swiper">
+                        <div class="swiper-wrapper">
+                          <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex flex-column justify-content-center">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li class="disabled"> <img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2"><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex flex-column justify-content-center">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li class="disabled"><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li><img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2 "><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex flex-column justify-content-center">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li> <img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2"><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                             <div class="swiper-slide">
+                            <div class="restaurentCard">
+                              <div class="restaurantImg">
+                                <img src="assets/images/restaurent-img.webp" alt="restaurent" class="img-fluid">
+                              </div>
+                              <div class="restaurentDetail mt-3">
+                                <div class="d-flex align-items-center justify-content-between topBlock">
+                                  <div class="text-left">
+                                    <h6>Green Curry</h6>
+                                    <ul class="d-flex align-items-center gap-3 ps-0">
+                                      <li><i class="fa-solid fa-location-dot mr-2"></i>Inner Richmond</li>
+                                      <li><span class="dots"></span>$$</li>
+                                      <li class="closed"><span class="dots"></span>Closed</li>
+                                    </ul>
+                                    <div class="restaurenType d-flex align-items-center gap-2">
+                                   <img src="assets/images/restaurenType.png" alt="Restaurent" class="img-fluid"><span>Chinese, Italian, North Indian</span>
+                                  </div>
+                                  </div>
+                                  <div class="text-right flex-shrink-0 d-flex flex-column justify-content-center">
+                                    <img src="assets/images/verified.png" alt="verified" class="img-fluid verified">
+                                    <span class="verifiedText">Verified</span>
+                                  </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between bottomBlock">
+                                  <div class="bottom-left">
+                                    <p>What we provide?</p>
+                                    <ul class="d-flex align-items-center gap-3 list-unstyled">
+                                      <li><img src="assets/images/delivery.png" alt="delivery" class="img-fluid me-2"><span>Delivery</span></li>
+                                      <li class="disabled"> <img src="assets/images/takeout.png" alt="takeout" class="img-fluid me-2"><span>Takeout</span></li>
+                                    </ul>
+                                  </div>
+                                  <div class="bottom-right w-25 ">
+                                    <a href="#" class="btn btn-primary w-100 justify-content-center">Visit</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                          <div class="allRestaurents my-3 text-center">
+                            <a href="#">See All Restaurants<i class="fa-solid fa-arrow-right-long ms-3"></i></a>
+                          </div>
+                      </div>
+                       <div class="arrowBtns d-flex align-items-center">
+                        <div class="restaurent-prev "><i class="fa-solid fa-arrow-left-long"></i></div>
+                        <div class="restaurent-next"><i class="fa-solid fa-arrow-right-long"></i></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+          </div>
+        </section>
+       <!-- Popular restaurants -->
+        <!-- Popular Locations -->
+         <section class="popularLocations">
+          <div class="container">
+            <div class="sectionText d-flex align-items-center justify-content-between">
+              <h2>Popular Locations</h2>
+                <div class="arrowBtns d-flex align-items-center  position-relative">
+                  <div class="location-prev prevBtn"><i class="fa-solid fa-arrow-left-long"></i>   </div>
+                  <div class="location-next nextBtn"><i class="fa-solid fa-arrow-right-long"></i></div>
+              </div>
+            </div>
+            <div class="locationSlider mt-md-5 mt-4 swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <a href="#">
+                    <div class="locationCard position-relative">
+                      <img src="assets/images/chefchaouen.webp" alt="chefchaouen" class="img-fluid">
+                      <div class="locationName">
+                        <h5>Chefchaouen</h5>
+                        <p>24 Listing</p>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="swiper-slide">
+                  <a href="#">
+                    <div class="locationCard position-relative">
+                      <img src="assets/images/fes.webp" alt="Fes" class="img-fluid">
+                      <div class="locationName">
+                        <h5>Fes</h5>
+                        <p>24 Listing</p>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="swiper-slide">
+                  <a href="#">
+                    <div class="locationCard position-relative">
+                      <img src="assets/images/marrakech.webp" alt="Marrakech" class="img-fluid">
+                      <div class="locationName">
+                        <h5>Marrakech</h5>
+                        <p>24 Listing</p>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="swiper-slide">
+                  <a href="#">
+                    <div class="locationCard position-relative">
+                      <img src="assets/images/ouarzazate.webp" alt="Ouarzazate" class="img-fluid">
+                      <div class="locationName">
+                        <h5>Ouarzazate</h5>
+                        <p>24 Listing</p>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="swiper-slide">
+                  <a href="#">
+                    <div class="locationCard position-relative">
+                      <img src="assets/images/essaouira.webp  " alt="Essaouira" class="img-fluid">
+                      <div class="locationName">
+                        <h5>Essaouira</h5>
+                        <p>24 Listing</p>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="swiper-slide">
+                  <a href="#">
+                    <div class="locationCard position-relative">
+                      <img src="assets/images/chefchaouen.webp" alt="chefchaouen" class="img-fluid">
+                      <div class="locationName">
+                        <h5>Chefchaouen</h5>
+                        <p>24 Listing</p>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+         </section>
+        <!-- Popular Locations -->
+         <!-- How it Works -->
+          <section class="howItWorks position-relative">
+            <div class="container">
+              <div class="sectionText text-center">
+                <h2>How it Works</h2>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+              </div>
+              <div class="row mt-md-5 mt-4 gy-4">
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="hwCard">
+                      <div class="d-flex flex-column justify-content-between ">
+                        <div class="steps">1</div>
+                        <div class="cardText">
+                          <p>Find the Perfect Restaurant for You</p>
+                          <p>Browse restaurants based on cuisine, location, ratings, and customer reviews</p>
+                        </div>
+                      </div>
+                      <div class="cardImg">
+                        <img src="assets/images/step1.webp" alt="step" class="img-fluid">
+                      </div>
+                  
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="hwCard">
+                    <div class="d-flex flex-column justify-content-between">
+                      <div class="steps">2</div>
+                      <div class="cardText">
+                        <p>Plan Your Dining Experience</p>
+                        <p>Select date, time, and number of guests</p>
+                      </div>
+                    </div>
+                      <div class="cardImg">
+                        <img src="assets/images/step2.webp" alt="step" class="img-fluid">
+                      </div>
+                      
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="hwCard">
+                    <div class="d-flex flex-column justify-content-between">
+                    <div class="steps">3</div>
+                    <div class="cardText">
+                      <p>Select Your Table</p>
+                      <p>Choose seating areas that suit your preference</p>
+                    </div>
+                    </div>
+                    <div class="cardImg">
+                      <img src="assets/images/step3.webp" alt="step" class="img-fluid">
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                  <div class="hwCard">
+                    <div class="d-flex flex-column justify-content-between">
+                    <div class="steps">4</div>
+                    <div class="cardText">
+                      <p>Confirm Your Reservation</p>
+                      <p>You’ll be notified once your table is confirmed by restaurant </p>
+                    </div>
+                    </div>
+                    <div class="cardImg">
+                      <img src="assets/images/step4.webp" alt="step" class="img-fluid">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+         <!-- How it Works -->
+          <!-- Download the app ... -->
+           <section class="downloadApp pb-0">
+            <div class="container">
+              <div class="row gy-4">
+                <div class="col-md-6 align-self-center">
+                    <div class="sectionText">
+                      <h2>Download the app form here...</h2>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 mt-md-5 mt-3">
+                      <a href="#">
+                        <img src="assets/images/google-play.webp" alt="Google Pay" class="img-fluid">
+                      </a>
+                      <a href="#">
+                        <img src="assets/images/app-store.webp" alt="App Store" class="img-fluid">
+                      </a>
+                    </div>
+
+                </div>
+                <div class="col-md-6">
+                  <div class="bannerImg text-center">
+                    <img src="assets/images/app-banner.webp" alt="banner img" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+            </div>
+           </section>
+          <!-- Download the app ... -->
+           <!-- Footer -->
+            <footer class="footer">
+              <div class="container">
+                <div class="row">
+                  <div class="col-md-3">
+                    <div class="footerMenus">
+                      <div class="footerLogo">
+                        <img src="assets/images/rizera.svg" alt="Rizera" class="img-fluid">
+                      </div>
+                      <div class="footerLinks">
+                        <h6>Address</h6>
+                        <p>4140 Parker Rd. Allentown,
+                          <br> New Mexico 31134</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <h6>Company</h6>
+                    <ul class="d-flex flex-column gap-3 list-unstyled">
+                      <li><a href="#">About us</a></li>
+                      <li><a href="#">Contact us</a></li>
+                      <li><a href="#">Pricing</a></li>
+                    </ul>
+                  </div>
+                   <div class="col-md-3">
+                    <h6>Support</h6>
+                    <div class="helpline">
+                      <p>Helpline</p>
+                      <a href="tel:(205) 555-0100">(205) 555-0100</a>
+                    </div>
+                    <div class="timing mt-3">
+                      <p>Timing</p>
+                      <p>Monday - Saturday <br>
+                        7AM to 10PM</p>
+                    </div>
+                  </div>
+                   <div class="col-md-3">
+                    <h6>Follow Us</h6>
+                    <ul class="d-flex flex-column gap-3 list-unstyled">
+                      <li><a href="#"><i class="fa-brands fa-facebook-f me-2"></i>Facebook</a></li>
+                      <li><a href="#"><i class="fa-brands fa-twitter me-2"></i>Twitter</a></li>
+                      <li><a href="#"><i class="fa-brands fa-instagram me-2"></i>Instagram</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </footer>
+           <!-- Footer -->
+    <!-- Scripts -->
+    <script src="assets/plugins/jquery/jquery.min.js"></script>
+    <script src="assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+    <script src="assets/plugins/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
